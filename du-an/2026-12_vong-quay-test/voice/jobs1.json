@@ -1,0 +1,12 @@
+{
+ "whisper": "small",
+ "jobs": [
+  {
+   "text": "Chào bạn, hôm nay trời đẹp quá. Mình vừa học xong ở thư viện, giờ đi dạo một vòng sân trường nhé.",
+   "out": "ref/tham-tu.wav",
+   "language": "vi",
+   "seed": 201,
+   "instruct": "male, child, high pitch"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+Vòng quay: ai truy đuổi bạn, ai bảo vệ bạn (bản test, phong cách 80s Cel Anime), 12/2026
+
+Hình, nhạc, tiếng động: tạo hoàn toàn bằng code trong thư mục này (Canvas 2D, WebGL, numpy, scipy).
+Không mẫu âm thanh, không ảnh có sẵn, không ảnh hay video AI.
+
+Nhân vật
+- Thám tử nhí: nhân vật riêng của phim (mũ thám tử kẻ ô, áo khoác be, khăn vàng mù tạt, kính lúp).
+  Không phải nhân vật của tác phẩm nào.
+- Trường Con: vẽ theo mô tả của người dùng (chủ kênh). Người dùng chịu trách nhiệm về quyền dùng tên và hình ảnh.
+
+Giọng nói (VoiceStudio / OmniVoice, chạy trên máy; file có watermark "synthetic" của VoiceStudio)
+- Trường Con: clone từ giọng mẫu của kênh "Ngoài Giáo Trình"
+  (what-if-studio/library/voices/kenh-ngoai-giao-trinh-chon-ai-chu-clone, seed 104), giọng người dùng đã dùng ở các tập trước.
+- Thám tử nhí: giọng thiết kế mới bằng mô tả "male, child, high pitch" (seed 201), không clone giọng người thật.
+  Lời thoại: voice/jobs2.json, voice/jobs_tt.json.
+
+Mã dùng lại
+- engine/cel.js, engine/post.js, engine/head80.js (thêm tuỳ chọn mắt nam, export hàm), cách làm bảng màu theo ánh sáng:
+  từ demo cel-anime-80s của thư viện Lemo-Opuscar, https://github.com/lemomo-ai/lemo-opuscar
+  Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab. Giấy phép MIT: engine/LICENSE-MIT.txt
+- Hàm nhạc cụ trong music/score.py viết lại theo music/score.py của cùng demo (bỏ numba), giấy phép MIT.
+- voice/vs_tts.py: từ skill what-if-animation trong xưởng hoat-hinh-3d.
+- Bộ công cụ dựng (core/render, core/audio/sfx.py) của thư viện, gọi từ build.sh, giấy phép MIT.
+
+Phông chữ (SIL Open Font License 1.1, văn bản giấy phép trong fonts/)
+- Kanit (Cadson Demak), https://github.com/google/fonts/tree/main/ofl/kanit
+- Barlow Semi Condensed (Jeremy Tribby), https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed
+
+Biển hiệu trong ngõ là chữ chung (KARAOKE, PHỞ, SỬA XE…), không phải thương hiệu.
+Chỉ học ngữ pháp hoạt hình cel thập niên 80 nói chung; không lấy nhân vật, thiết kế hay cảnh của tác phẩm nào.

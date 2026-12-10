@@ -1,0 +1,19 @@
+<TÊN PHIM> (80s Cel Anime), <tháng/năm>
+
+Hình, nhạc, tiếng động: dựng hoàn toàn bằng code trong thư mục này (Canvas 2D, WebGL, numpy, numba, scipy).
+Không mẫu âm thanh, không ảnh có sẵn, không ảnh hay video AI.
+
+Mã dùng lại (giấy phép MIT, LICENSE-MIT.txt)
+- cel.js, pal.js, head80.js, post.js, fx.js, hud.js, bg.js, hands.js, limb.js, layer.js, test.js, music/score.py (phần nhạc cụ và master),
+  mix.py (cách hoà âm): từ demo cel-anime-80s của thư viện Lemo-Opuscar, https://github.com/lemomo-ai/lemo-opuscar @ 439b98a
+  Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab.
+- Tiếng động: core/audio/sfx.py của cùng thư viện (MIT).
+
+Giọng nói (VoiceStudio / OmniVoice, chạy trên máy; file có watermark "synthetic" của VoiceStudio)
+- <người nói>: <thiết kế giọng "..." seed ... | clone từ ... seed ...>
+
+Phông chữ (SIL Open Font License 1.1, văn bản giấy phép trong fonts/)
+- Kanit (Cadson Demak) · Barlow Semi Condensed (Jeremy Tribby) · Dela Gothic One (The Dela Gothic Project Authors)
+
+Nhân vật: <nhân vật riêng của phim / theo mô tả của người dùng>. Biển hiệu là chữ chung, không phải thương hiệu.
+Chỉ học ngữ pháp hoạt hình cel thập niên 80 nói chung; không lấy nhân vật, thiết kế hay cảnh của tác phẩm nào.

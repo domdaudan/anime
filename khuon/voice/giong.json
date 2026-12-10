@@ -1,0 +1,5 @@
+{
+ "_ghi_chu": "Giọng cho từng người nói (khóa = trường who trong VO của story.js). Mỗi giọng: thiết kế mới (instruct) hoặc clone từ file mẫu (ref_audio + ref_text, đường dẫn tính từ voice/). instruct hợp lệ của OmniVoice: giới tính (male/female), tuổi (child, teenager, young adult, middle-aged, elderly), cao độ (very low … very high), whisper, accent. name: tên hiện trong .srt.",
+ "A": { "name": "", "instruct": "female, young adult, moderate pitch", "seed": 14, "speed": 1.0 },
+ "D": { "name": "Bộ đàm", "instruct": "male, middle-aged, low pitch", "seed": 23, "speed": 1.0 }
+}

@@ -1,0 +1,16 @@
+{
+ "_ghi_chu": "Giọng cho từng người nói (khóa = who trong VO của story.js). G: thiết kế mới. C: clone giọng chủ quán (tập 'chọn ai', kênh Ngoài giáo trình).",
+ "G": {
+  "name": "Goku",
+  "instruct": "male, young adult, high pitch",
+  "seed": 47,
+  "speed": 1.0
+ },
+ "C": {
+  "name": "Trường Con",
+  "ref_audio": "ref/truong-con.wav",
+  "ref_text": "Hello cả nhà, hôm nay mình review cái máy sấy tóc mới mua nha. Nhìn nhỏ nhỏ vậy thôi chứ gió mạnh lắm, sấy năm phút là khô luôn, anh em thấy chưa?",
+  "seed": 211,
+  "speed": 1.0
+ }
+}

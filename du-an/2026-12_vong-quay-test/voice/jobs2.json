@@ -1,0 +1,48 @@
+{
+ "whisper": "small",
+ "jobs": [
+  {
+   "text": "Đứng lại! Chạy đâu cho thoát!",
+   "out": "tt1.wav",
+   "language": "vi",
+   "seed": 201,
+   "ref_audio": "ref/tham-tu.wav",
+   "ref_text": "Chào bạn, hôm nay trời đẹp quá. Mình vừa học xong ở thư viện, giờ đi dạo một vòng sân trường nhé.",
+   "speed": 1.08
+  },
+  {
+   "text": "Hết đường rồi nhé!",
+   "out": "tt2.wav",
+   "language": "vi",
+   "seed": 201,
+   "ref_audio": "ref/tham-tu.wav",
+   "ref_text": "Chào bạn, hôm nay trời đẹp quá. Mình vừa học xong ở thư viện, giờ đi dạo một vòng sân trường nhé.",
+   "speed": 1.08
+  },
+  {
+   "text": "Dạ... em xin lỗi ạ!",
+   "out": "tt3.wav",
+   "language": "vi",
+   "seed": 201,
+   "ref_audio": "ref/tham-tu.wav",
+   "ref_text": "Chào bạn, hôm nay trời đẹp quá. Mình vừa học xong ở thư viện, giờ đi dạo một vòng sân trường nhé.",
+   "speed": 1.08
+  },
+  {
+   "text": "Ê nhóc. Đụng vào em anh à?",
+   "out": "tc1.wav",
+   "language": "vi",
+   "seed": 104,
+   "ref_audio": "ref/kenh-ngoai-giao-trinh-chon-ai-chu-clone.wav",
+   "ref_text": "Hello cả nhà, hôm nay mình review cái máy sấy tóc mới mua nha. Nhìn nhỏ nhỏ vậy thôi chứ gió mạnh lắm, sấy năm phút là khô luôn, anh em thấy chưa?"
+  },
+  {
+   "text": "Yên tâm. Có anh đây rồi.",
+   "out": "tc2.wav",
+   "language": "vi",
+   "seed": 104,
+   "ref_audio": "ref/kenh-ngoai-giao-trinh-chon-ai-chu-clone.wav",
+   "ref_text": "Hello cả nhà, hôm nay mình review cái máy sấy tóc mới mua nha. Nhìn nhỏ nhỏ vậy thôi chứ gió mạnh lắm, sấy năm phút là khô luôn, anh em thấy chưa?"
+  }
+ ]
+}

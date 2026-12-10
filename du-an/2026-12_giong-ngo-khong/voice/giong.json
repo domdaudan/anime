@@ -1,0 +1,7 @@
+{
+ "_ghi_chu": "Giọng cho từng người nói (khoá = who trong VO của story.js). Cả bốn là giọng thiết kế mới (OmniVoice instruct).",
+ "C": { "name": "Cháu", "instruct": "male, child, moderate pitch", "seed": 31, "speed": 0.95 },
+ "G": { "name": "Gióng", "instruct": "male, young adult, low pitch", "seed": 73, "speed": 0.95 },
+ "K": { "name": "Tôn Ngộ Không", "instruct": "male, middle-aged, high pitch", "seed": 59, "speed": 1.05 },
+ "B": { "name": "Bà Tư", "instruct": "female, elderly, moderate pitch", "seed": 17, "speed": 0.95 }
+}

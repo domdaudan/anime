@@ -1,0 +1,18 @@
+# đường tắt ra ngoài xưởng (thư viện Lemo-Opuscar, VoiceStudio)
+/lib
+/voicestudio
+
+# sản phẩm trung gian của build.sh, dựng lại được
+out/
+stems/
+*.wav
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# máy
+.DS_Store
+.claude/settings.local.json
+.env
+.env.*
